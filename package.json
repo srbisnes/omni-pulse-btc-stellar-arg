@@ -1,0 +1,5 @@
+{
+  "name": "omni-pulse-btc-stellar-arg",
+  "version": "0.1.0",
+  "scripts": {"dev": "next dev"}
+}
